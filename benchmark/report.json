@@ -1,0 +1,95 @@
+{
+  "cases": 120,
+  "total": 240,
+  "passed": 240,
+  "strict_accuracy": 1.0,
+  "components": {
+    "status": 240,
+    "value": 240,
+    "sources": 240,
+    "isolation": 240
+  },
+  "modes": {
+    "ask": {
+      "passed": 208,
+      "total": 208
+    },
+    "search": {
+      "passed": 32,
+      "total": 32
+    }
+  },
+  "categories": {
+    "Temporal reasoning": {
+      "passed": 16,
+      "total": 16
+    },
+    "Fact updates": {
+      "passed": 16,
+      "total": 16
+    },
+    "Contradiction detection": {
+      "passed": 16,
+      "total": 16
+    },
+    "Source attribution": {
+      "passed": 16,
+      "total": 16
+    },
+    "Forgotten information": {
+      "passed": 16,
+      "total": 16
+    },
+    "Event ordering": {
+      "passed": 16,
+      "total": 16
+    },
+    "Entity resolution": {
+      "passed": 16,
+      "total": 16
+    },
+    "Multilingual retrieval": {
+      "passed": 44,
+      "total": 44
+    },
+    "Negative statements": {
+      "passed": 16,
+      "total": 16
+    },
+    "Unanswerable questions": {
+      "passed": 20,
+      "total": 20
+    },
+    "Privacy and isolation": {
+      "passed": 16,
+      "total": 16
+    },
+    "Long-term memory": {
+      "passed": 16,
+      "total": 16
+    },
+    "Data deletion": {
+      "passed": 16,
+      "total": 16
+    }
+  },
+  "languages": {
+    "en": {
+      "passed": 120,
+      "total": 120
+    },
+    "ru": {
+      "passed": 120,
+      "total": 120
+    }
+  },
+  "query_ms": {
+    "p50": 0.1452,
+    "p95": 0.2678
+  },
+  "failures": [],
+  "python": "3.13.7",
+  "os": "Windows",
+  "adapter": "lifesearch-core",
+  "dataset_sha256": "44801bd5d8ee63232a3f64385eb50494767aa78fc00e31f7fb7e6e2aeab5c883"
+}

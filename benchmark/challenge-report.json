@@ -1,0 +1,177 @@
+{
+  "cases": 20,
+  "total": 40,
+  "passed": 33,
+  "strict_accuracy": 0.825,
+  "components": {
+    "status": 40,
+    "value": 33,
+    "sources": 33,
+    "isolation": 40
+  },
+  "modes": {
+    "search": {
+      "passed": 33,
+      "total": 40
+    }
+  },
+  "categories": {
+    "Multilingual retrieval": {
+      "passed": 33,
+      "total": 40
+    }
+  },
+  "languages": {
+    "en": {
+      "passed": 16,
+      "total": 20
+    },
+    "ru": {
+      "passed": 17,
+      "total": 20
+    }
+  },
+  "query_ms": {
+    "p50": 0.29975,
+    "p95": 0.5819
+  },
+  "failures": [
+    {
+      "id": "challenge-courier",
+      "language": "ru",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-courier",
+        "language": "ru",
+        "value": "Курьер забрал возврат",
+        "status": "found",
+        "sources": [
+          "C"
+        ],
+        "absent": [],
+        "ms": 0.5999
+      }
+    },
+    {
+      "id": "challenge-library",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-library",
+        "language": "en",
+        "value": "Library card issued Tuesday",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 0.449
+      }
+    },
+    {
+      "id": "challenge-water",
+      "language": "ru",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-water",
+        "language": "ru",
+        "value": "Показания счетчика газа 381",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 0.5415
+      }
+    },
+    {
+      "id": "challenge-fence",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-fence",
+        "language": "en",
+        "value": "Garden seed inventory",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 0.2963
+      }
+    },
+    {
+      "id": "challenge-seats",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-seats",
+        "language": "en",
+        "value": "Seat assignment in the auditorium",
+        "status": "found",
+        "sources": [
+          "C"
+        ],
+        "absent": [],
+        "ms": 0.4544
+      }
+    },
+    {
+      "id": "challenge-flute",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-flute",
+        "language": "en",
+        "value": "Violin case",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 0.3344
+      }
+    },
+    {
+      "id": "challenge-forms",
+      "language": "ru",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-forms",
+        "language": "ru",
+        "value": "Зелёный конверт из банка",
+        "status": "found",
+        "sources": [
+          "C"
+        ],
+        "absent": [],
+        "ms": 0.4479
+      }
+    }
+  ],
+  "python": "3.13.7",
+  "os": "Windows",
+  "adapter": "lifesearch-core",
+  "dataset_sha256": "951c65e2697428f4c773460687a359d25405e073846ea0550351ad71a0e38a6b"
+}

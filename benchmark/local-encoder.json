@@ -1,0 +1,217 @@
+{
+  "cases": 20,
+  "total": 40,
+  "passed": 31,
+  "strict_accuracy": 0.775,
+  "components": {
+    "status": 40,
+    "value": 31,
+    "sources": 31,
+    "isolation": 40
+  },
+  "modes": {
+    "search": {
+      "passed": 31,
+      "total": 40
+    }
+  },
+  "categories": {
+    "Multilingual retrieval": {
+      "passed": 31,
+      "total": 40
+    }
+  },
+  "languages": {
+    "en": {
+      "passed": 13,
+      "total": 20
+    },
+    "ru": {
+      "passed": 18,
+      "total": 20
+    }
+  },
+  "query_ms": {
+    "p50": 2.57985,
+    "p95": 2.9343
+  },
+  "failures": [
+    {
+      "id": "challenge-courier",
+      "language": "ru",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-courier",
+        "language": "ru",
+        "value": "Delivery receipt for the machine",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 2.9343
+      }
+    },
+    {
+      "id": "challenge-library",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-library",
+        "language": "en",
+        "value": "Library card issued Tuesday",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 2.6817
+      }
+    },
+    {
+      "id": "challenge-keys",
+      "language": "ru",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-keys",
+        "language": "ru",
+        "value": "Я положил ключ от дома в сейф",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 2.563
+      }
+    },
+    {
+      "id": "challenge-concert",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-concert",
+        "language": "en",
+        "value": "Red train ticket",
+        "status": "found",
+        "sources": [
+          "C"
+        ],
+        "absent": [],
+        "ms": 2.2579
+      }
+    },
+    {
+      "id": "challenge-umbrella",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-umbrella",
+        "language": "en",
+        "value": "Small umbrellas wholesale",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 2.7213
+      }
+    },
+    {
+      "id": "challenge-medicine",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-medicine",
+        "language": "en",
+        "value": "Travel kit discount",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 2.629
+      }
+    },
+    {
+      "id": "challenge-flute",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-flute",
+        "language": "en",
+        "value": "Violin case",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 2.508
+      }
+    },
+    {
+      "id": "challenge-bakery",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-bakery",
+        "language": "en",
+        "value": "Receipt for a bag",
+        "status": "found",
+        "sources": [
+          "B"
+        ],
+        "absent": [],
+        "ms": 2.4278
+      }
+    },
+    {
+      "id": "challenge-desk",
+      "language": "en",
+      "failed": [
+        "value",
+        "sources"
+      ],
+      "observed": {
+        "id": "challenge-desk",
+        "language": "en",
+        "value": "Drawer full of old keys",
+        "status": "found",
+        "sources": [
+          "A"
+        ],
+        "absent": [],
+        "ms": 2.6086
+      }
+    }
+  ],
+  "python": "3.13.7",
+  "os": "Windows",
+  "adapter": "lifesearch-core",
+  "dataset_sha256": "951c65e2697428f4c773460687a359d25405e073846ea0550351ad71a0e38a6b",
+  "encoder": "mean-pool-128",
+  "model_and_tokenizer_sha256": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebcb60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+}

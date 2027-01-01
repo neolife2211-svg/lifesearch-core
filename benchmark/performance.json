@@ -1,0 +1,24 @@
+{
+  "rows": 2500,
+  "seconds_to_insert": 0.989,
+  "samples": 40,
+  "python": "3.13.7",
+  "os": "Windows",
+  "sqlite": "3.50.4",
+  "event_lookup": {
+    "median_ms": 0.074,
+    "p95_ms": 0.1
+  },
+  "lexical": {
+    "median_ms": 12.045,
+    "p95_ms": 12.691
+  },
+  "semantic": {
+    "median_ms": 10.039,
+    "p95_ms": 10.912
+  },
+  "hybrid": {
+    "median_ms": 11.321,
+    "p95_ms": 11.77
+  }
+}
