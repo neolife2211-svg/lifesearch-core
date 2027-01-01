@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LifeSearch Core</title>
+    <link rel="stylesheet" href="/ui/app.css" />
+    <script defer src="/ui/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">
+          <svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true">
+            <rect width="42" height="42" rx="13" fill="#584bd2" />
+            <g
+              stroke="white"
+              fill="none"
+              stroke-width="2.6"
+              stroke-linecap="round"
+            >
+              <path
+                d="M29 12a12 12 0 1 0 2 15M21 15a6 6 0 1 0 6 6M22 20l9-10"
+              />
+            </g>
+          </svg>
+          LifeSearch <span>Core</span>
+        </div>
+        <div class="controls">
+          <button id="lang">RU</button
+          ><button id="theme" aria-label="Theme">☾</button
+          ><button id="new" class="primary" data-t="new"></button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><i></i><span id="mode"></span></div>
+        <h1 data-t="title"></h1>
+        <p id="subtitle"></p>
+      </section>
+      <form id="search">
+        <svg
+          width="26"
+          height="26"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <circle cx="10" cy="10" r="7" />
+          <path d="m15 15 6 6" /></svg
+        ><input
+          id="q"
+          maxlength="500"
+          required
+          autocomplete="off"
+          aria-label="Question"
+        /><button class="primary" data-t="search"></button>
+      </form>
+      <div class="filters">
+        <label><span data-t="asof"></span> <input type="date" id="at" /></label
+        ><button id="now" data-t="now"></button
+        ><span id="samples"
+          ><button id="past" data-t="past"></button
+          ><button id="passport" data-t="passport"></button
+        ></span>
+      </div>
+      <div role="alert" id="error"></div>
+      <section id="results" hidden aria-live="polite">
+        <article class="answer">
+          <div class="kicker" id="status"></div>
+          <h2 id="value"></h2>
+          <p id="why"></p>
+          <div id="meta"></div>
+        </article>
+        <div class="grid">
+          <section>
+            <h3 id="history"></h3>
+            <div id="events"></div>
+          </section>
+          <aside>
+            <h3 data-t="evidence"></h3>
+            <div id="source"></div>
+          </aside>
+        </div>
+      </section>
+      <footer>
+        <span data-t="local"></span><span>LifeSearch Core · 0.1</span>
+      </footer>
+    </main>
+    <dialog id="add">
+      <form id="editor">
+        <h2 data-t="new"></h2>
+        <label
+          ><span data-t="note"></span
+          ><textarea id="note" required maxlength="16000"></textarea>
+        </label>
+        <label
+          ><span data-t="event"></span><input id="when" type="date" /></label
+        ><label
+          ><span data-t="file"></span
+          ><input id="file" value="manual" maxlength="240" required
+        /></label>
+        <div class="controls">
+          <button type="button" id="cancel" data-t="cancel"></button
+          ><button class="primary" data-t="save"></button>
+        </div>
+        <p role="alert" id="fail"></p>
+      </form>
+    </dialog>
+  </body>
+</html>
