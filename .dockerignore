@@ -1,0 +1,14 @@
+**
+!README.md
+!LICENSE
+!pyproject.toml
+!uv.lock
+!src/
+!src/lifesearch/
+!src/lifesearch/*.py
+!src/lifesearch/*.typed
+!src/lifesearch/ocr.cjs
+!src/lifesearch/ui/
+!src/lifesearch/ui/*.css
+!src/lifesearch/ui/*.js
+!src/lifesearch/ui/*.html
